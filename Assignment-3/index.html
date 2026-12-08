@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3</title>
+    
+      <!-- Daisy UI CDN  -->
+      <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+      <script src="https://cdn.tailwindcss.com"></script>
+      <!-- Tailwind CSS CND  -->
+      <script src="https://cdn.tailwindcss.com"></script>
+      <!-- Font Manrope link  -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+      <!-- Font awesome CDN  -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+      <style>
+     .manrope{
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+}
+
+ </style>
+ <script>
+     tailwind.config = {
+       theme: {
+         extend: {
+           colors: {
+             clifford: '#da373d',
+             'text-primary':'#E76F51',
+             'nav-color':'#E9E9E9'
+             
+             
+
+           }
+         }
+       }
+     }
+   </script>
+</head>
+<body>
+    <header class="bg-[#FFFFFF]">
+        <!-- Navbar Part  -->
+       <nav class=" w-11/12 mx-auto">
+        <div class="navbar bg-base-100">
+          <div class="navbar-start">
+            
+            <button class="btn btn-ghost font-bold text-2xl"><i
+              class="fa-solid fa-arrow-right -rotate-45 bg-[#ABEF5F] rounded-2xl p-1"></i> Rinterio</button>
+
+          </div>
+          <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+              <li class="text-[#494949] font-bold"><a>Home</a></li>
+              <li class="text-[#737373]"><a>Services</a></li>
+              <li class="text-[#737373]"><a>Portfolio</a></li>
+              <li class="text-[#737373]"><a>Blogs</a></li>
+              <li class="text-[#737373]"><a>Contact us</a></li>
+            </ul>
+          </div>
+          <div class="navbar-end">
+             
+              
+                <button class="hidden md:block m-2 "> <i class="fa-solid fa-magnifying-glass rounded-2xl p-1 bg-[#E9E9E9]"></i>
+                </button>
+               <button class="m-2 hidden md:block"><i class="fa-solid fa-cart-shopping  rounded-2xl p-1 bg-[#E9E9E9]"></i></button>
+             
+             
+             
+             
+              <button class="btn btn-ghost font-bold text-2xl hidden md:block bg-[#ABEF5F]">Book Consult <i
+                class="fa-solid fa-arrow-right -rotate-45 bg-black rounded-2xl p-1 text-white"></i>
+              </button>
+            </div>
+            
+            <div class="dropdown">
+              <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4 6h16M4 12h8m-8 6h16" />
+                </svg>
+              </div>
+              <ul
+                tabindex="0"
+                class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+                <li><a>Home</a></li>
+                <li><a>Services</a></li>
+                <li><a>Portfolio</a></li>
+                <li><a>Blogs</a></li>
+                <li><a>Contact us</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+       </nav>
+    <!-- Header section  -->
+    <section class="flex flex-col w-11/12 mx-auto">
+      <div class=" text-center mb-7 ">
+        <img class="mx-auto" src="assets/banner.png" alt="banner">
+        <div class="items-center space-x-4 space-y-4 mb-6">
+          <h1 class="manrope text-5xl font-extrabold"> A barn house of this design has a <br> striking appearance</h1>
+          <p class="manrope text-base font-medium">The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood,
+             sleek metal accents, and large windows that flood the space with natural light.</p>
+        </div>
+        
+           <button class="btn contrast-less: bg-[#c1fa80]">View Details <i
+            class="fa-solid fa-arrow-right -rotate-45 bg-[#ABEF5F] rounded-2xl p-1"></i></button>
+      </div>
+      
+    </section>
+        
+  </header>
+    <!-- Main Section  -->
+    <main class="bg-[#F4F4F4] mx-auto">
+      <!-- Main Section part 1 -->
+         <section class="bg-[#F4F4F4] py-[48px] md:py-[100px] px-6 lg:px-0 manrope">
+
+          <!-- Container. -->
+          <div class="relative container mx-auto">
+              <img src="assets/Vector.png" alt="" class="hidden lg:block absolute -top-16 -left-12">
+
+              <div class="flex flex-col  justify-between lg:flex-row">
+
+                  <!-- Design Content. -->
+                  <div class="lg:w-1/2 grid grid-cols-1 items-center">
+
+                      <!-- About Us Box. -->
+                      <div class="w-[130px] flex gap-1 mx-auto lg:mx-0 bg-[#FFFFFF] rounded-[24px] px-4 py-2 mb-4">
+                          <div class=""><i class="fa-solid fa-arrow-right"></i></div>
+                          <div>
+                              <p class="font-bold">About Us</p>
+                          </div>
+                      </div>
+
+                      <h3
+                          class="text-[#212121] text-[32px] lg:text-[40px] font-bold mb-6  lg:pr-[180px] text-center lg:text-left">
+                          We design thoughtful,
+                          liveable
+                          spaces</h3>
+
+                      <p class="text-[#494949] font-medium mb-6 pr-0  lg:pr-[180px] text-center lg:text-left">
+                          Transparency sets us apart. Our architectural expertise allows us to pair initial
+                          designs with detailed cost estimates, so you know what to expect budget-wise from the
+                          start. </p>
+
+                      <!-- Design Box. -->
+                      <div class="grid grid-cols-1 md:grid-cols-2 md:gap-5 lg:grid-cols-1">
+                          <!--Box - 1 -->
+                          <div
+                              class="mb-6 w-full lg:w-[650px] flex gap-5 lg:gap-8 p-6 bg-[#FFFFFF] rounded-[16px]">
+                              <img src="assets/commercial.png" alt="" class="h-2/5 lg:h-full">
+                              <div class="">
+                                  <h3 class="text-[#494949] text-[20px] font-extrabold">Commercial</h3>
+                                  <p class="text-[#737373] font-medium lg:pr-[100px]">The aircraft has since been
+                                      almost completely withdrawn from commercial </p>
+                              </div>
+                          </div>
+
+                          <!--Box - 2 -->
+                          <div
+                              class="mb-6 w-full lg:w-[650px] flex gap-5 lg:gap-8 p-6 bg-[#FFFFFF] rounded-[16px]">
+                              <img src="assets/residential.png" alt="" class="h-2/5 lg:h-full">
+                              <div class="">
+                                  <h3 class="text-[#494949] text-[20px] font-extrabold">Residential</h3>
+                                  <p class="text-[#737373] font-medium lg:pr-[100px]">Our first hypothesis is that
+                                      residential re-sorting should significantly increase</p>
+                              </div>
+                          </div>
+                      </div>
+
+                  </div>
+
+                  <!-- Design Image. -->
+                  <div class="">
+                      <img src="assets/Rectangle.png" alt="" class="md:bg-cover md:w-full lg:h-full">
+                  </div>
+              </div>
+          </div>
+       </section>
+        <!-- Main Section part 2 -->
+         <section class=" mx-auto p-8 bg-[#F4F4F4] manrope">
+          <div>
+            <div class="flex flex-col text-center gap-3">
+              <button class="btn  bg-[#FFFFFF] rounded-2xl p-1 h-[36px] w-[160px] mx-auto"><i class="fa-solid fa-arrow-right "></i>How we works</button>
+              <h1 class=" font-bold text-4xl" >Our Works Process</h1>
+              <p class="mb-5">The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal accents.</p>
+
+            </div>
+            <div class="lg:grid lg:grid-cols-4 md:grid md:grid-cols-2 gap-4 ">
+              <div class="mb-6 w-full lg:w-[275px] flex flex-col gap-5 md:gap-8 p-6 lg:space-y-4 md:space-y-4 lg:gap-8 bg-[#E7C1D3] rounded-[16px]">
+                <img class="w-[48px] h-[48px]" src="assets/concept.png" alt="">
+                <h1>Concept</h1>
+                <p>The barn house captivates with its blend of rustic charm and modern.</p>
+              </div>
+              <div class="mb-6 w-full lg:w-[275px] flex flex-col gap-5 md:gap-8 md:space-y-4 p-6 lg:space-y-4 lg:gap-8 bg-[#EFDA6E] rounded-[16px]">
+                <img class="w-[48px] h-[48px]" src="assets/flow-chart.png" alt="">
+                <h1>Design Process</h1>
+                <p>The barn house captivates with its blend of rustic charm and modern.</p>
+              </div>
+              <div class="mb-6 w-full lg:w-[275px] flex flex-col gap-5 md:gap-8 p-6 md:space-y-4 lg:space-y-4 lg:gap-8 bg-[#A4DAC3] rounded-[16px]">
+                <img class="w-[48px] h-[48px]" src="assets/vision.png" alt="">
+                <h1>Supervision </h1>
+                <p>The barn house captivates with its blend of rustic charm and modern.</p>
+              </div>
+              <div class="mb-6 w-full lg:w-[275px] flex flex-col gap-5 md:gap-8  p-6 lg:space-y-4 md:space-y-4 lg:gap-8 bg-[#77AAEA] rounded-[16px]">
+                <img class="w-[48px] h-[48px]" src="assets/budget-planning.png" alt="">
+                <h1>Budget Planning </h1>
+                <p>The barn house captivates with its blend of rustic charm and modern.</p>
+              </div>
+            </div>
+          </div>
+         </section>
+         <!-- Main Section Part 3  -->
+          <section class=" manrope text-center gap-2">
+            <div class="space-y-4">
+              <button class="btn text-[#494949] bg-[#ABEF5F33] rounded-md"><i class="fa-solid fa-arrow-right"></i>Explore our Latest works</button>
+              <h1 class=" font-bold text-4xl">Our Latest Portfolio</h1>
+              <p class=" font-medium text-lg">The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal accents.</p>
+            </div>
+            <div> 
+              <!-- imgage part 1   -->
+                <div class="lg:flex m-6"> 
+                  <div class="m-6 p-6 gap-3 bg-[#FFFFFF] rounded-md lg:flex lg:justify-center shadow"> 
+                    <img class="mx-auto" src="assets/img1.png" alt="img1">
+                  <div>
+                      <h1 class="font-extrabold text-[24px]">Commercial</h1>
+                      <p  class=" font-medium text-lg">The barn house captivates with its blend of rustic charm and modern. The barn house captivates with
+                         its blend of rustic charm and modern .</p>
+                         <button class="btn btn-ghost contrast-less text-[20px] font-extrabold">View Details <i
+                          class="fa-solid fa-arrow-right -rotate-45 bg-[#ABEF5F] rounded-2xl p-1"></i></button>
+                     </div>
+                     
+                   </div>
+                   <img class="p-3 m-1 bg-[#FFFFFF] rounded-lg mx-auto" src="assets/img2.png" alt="">
+                </div>
+                <!-- imgage part 2  -->
+                 <div class="lg:flex">
+                  <img class="p-6 bg-[#FFFFFF] rounded-lg mx-auto" src="assets/img3.png" alt="img3">
+                  
+                  <div class="m-3 p-6 gap-3 bg-[#FFFFFF] rounded-md lg:flex lg:justify-center shadow"> 
+                    <img class="mx-auto" src="assets/img4.png" alt="img4">
+                  <div>
+                      <h1 class="font-extrabold text-[24px]">Commercial</h1>
+                      <p  class=" font-medium text-lg">The barn house captivates with its blend of rustic charm and modern. The barn house captivates with
+                         its blend of rustic charm and modern .</p>
+                         <button class="btn btn-ghost contrast-less text-[20px] font-extrabold">View Details <i
+                          class="fa-solid fa-arrow-right -rotate-45 bg-[#ABEF5F] rounded-2xl p-1"></i></button>
+                     </div>
+                     
+                   </div>
+                   <img class="p-6 bg-[#FFFFFF] rounded-lg mx-auto" src="assets/img5.png" alt="img5">
+                 </div>
+
+             </div>  
+          </section>
+          <!-- Main Section Part 4 or Extra Part  -->
+    <section >
+      <div class="p-[100px] manrope text-center gap-5">
+        <div class="space-y-4 ">
+          <button class="btn text-[#494949] bg-[#ABEF5F33] rounded-md"><i class="fa-solid fa-arrow-right"></i>Rinterio Project</button>
+          <h1 class=" font-bold text-4xl">Our Some Complete Project</h1>
+          <p class=" font-medium text-lg">The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal accents.</p>
+        </div>
+      </div>
+    <div class=" mx-auto lg:space-x-5 lg:grid lg:grid-cols-2 m-3 p-5">
+              <!-- Card 1  -->
+              <div class="mb-6 w-full  flex gap-3 lg:gap-8 p-6 bg-[#FFFFFF] rounded-[16px]">               
+                     <div class="">
+                         <h3 class="text-[#494949] text-[20px] font-extrabold">Shopner Nir</h3>
+                          <p class="text-[#737373] font-medium lg:pr-[100px]">Our first hypothesis is that
+                              residential re-sorting should significantly increase</p>
+                              
+                     </div>
+                     <img src="assets/article1.png" alt="" class="h-2/5 lg:h-full">
+                </div>
+                <!-- Card 2  --><div class="mb-6 w-full lg:w-[650px] flex gap-5 lg:gap-8 p-6 bg-[#FFFFFF] rounded-[16px]">               
+                     <div class="mx-auto">
+                      <h3 class="text-[#494949] text-[20px] font-extrabold">Jannat Vila</h3>
+                       <p class="text-[#737373] font-medium lg:pr-[100px]">Our first hypothesis is that
+                           residential re-sorting should significantly increase</p>
+                           
+                  </div>
+                  <img src="assets/article2.png" alt="" class="h-2/5 lg:h-full">
+               </div>
+               <!-- Card 3  -->
+               <div class="mb-6 w-full lg:w-[650px] flex gap-5 lg:gap-8 p-6 bg-[#FFFFFF] rounded-[16px]">               
+                <div class="">
+                    <h3 class="text-[#494949] text-[20px] font-extrabold">Mozid Mansion</h3>
+                     <p class="text-[#737373] font-medium lg:pr-[100px]">Our first hypothesis is that
+                         residential re-sorting should significantly increase</p>
+                </div>
+                <img src="assets/article3.png" alt="" class="h-2/5 lg:h-full">
+             </div>
+             <!-- Card 4  -->
+             <div class="mb-6 w-full lg:w-[650px] flex gap-5 lg:gap-8 p-6 bg-[#FFFFFF] rounded-[16px]">               
+              <div class="">
+                  <h3 class="text-[#494949] text-[20px] font-extrabold">SM Vila</h3>
+                   <p class="text-[#737373] font-medium lg:pr-[100px]">Our first hypothesis is that
+                       residential re-sorting should significantly increase</p>
+              </div>
+              <img src="assets/img3.png" alt="" class="h-2/5 lg:h-full">
+           </div>
+           <!-- Card 5  -->
+           <div class="mb-6 w-full lg:w-[650px] flex gap-5 lg:gap-8 p-6 bg-[#FFFFFF] rounded-[16px]">               
+            <div class="">
+                <h3 class="text-[#494949] text-[20px] font-extrabold">Residential Home</h3>
+                 <p class="text-[#737373] font-medium lg:pr-[100px]">Our first hypothesis is that
+                     residential re-sorting should significantly increase</p>
+            </div>
+            <img src="assets/img4.png" alt="" class="h-2/5 lg:h-full">
+         </div>
+         <!-- Card 6  -->
+         <div class="mb-6 w-full lg:w-[650px] flex gap-5 lg:gap-8 p-6 bg-[#FFFFFF] rounded-[16px]">               
+          <div class="">
+              <h3 class="text-[#494949] text-[20px] font-extrabold">Somrat Mansion</h3>
+               <p class="text-[#737373] font-medium lg:pr-[100px]">Our first hypothesis is that
+                   residential re-sorting should significantly increase</p>
+          </div>
+          <img src="assets/img5.png" alt="" class="h-2/5 lg:h-full">
+       </div>
+
+    </div>
+    </section>
+         <!-- Main section Part 5 or Form Section  -->
+          <section class="bg-img">
+          <div class="mb-5 ">
+              <div class="p-[100px] manrope text-center gap-2">
+                <div class="space-y-3 ">
+                  <button class="btn text-[#494949] bg-[#ABEF5F33] rounded-md"><i class="fa-solid fa-arrow-right"></i>Let’s Connect</button>
+                  <h1 class=" font-bold text-4xl">Let’s Discuss Next Project</h1>
+                  <p class=" font-medium text-lg">The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal accents.</p>
+                </div>
+                <div class="mt-5">
+                  <div class="gap-6 mb-8 grid grid-cols-1 lg:grid-cols-2">
+                    <input type="text" placeholder="First Name" class="input input-bordered w-full box-border border border-[#E9E9E9]
+                rounded-[30px] h-[65px] pl-5 text-[#A0A0A0] font-medium" />
+                    <input type="text" placeholder="Last Name" class="input input-bordered w-full box-border border border-[#E9E9E9]
+                rounded-[30px] h-[65px] pl-5 text-[#A0A0A0] font-medium" />
+                    <input type="text" placeholder="Mobile Number" class="input input-bordered w-full box-border border border-[#E9E9E9]
+                rounded-[30px] h-[65px] pl-5 text-[#A0A0A0] font-medium" />
+                    <input type="text" placeholder="Email Account" class="input input-bordered w-full box-border border border-[#E9E9E9]
+                rounded-[30px] h-[65px] pl-5 text-[#A0A0A0] font-medium" />
+               </div>
+                </div>
+                    <textarea name="" id="" placeholder="Write your message here" class="textarea textrea-bordered w-full h-[220px] box-border border-[#FFFFFF]"></textarea>
+                    <div class="flex flex-col  mx-auto mt-5">
+                      <button class="btn contrast-less: bg-[#c1fa80]">View Details <i
+                        class="fa-solid fa-arrow-right -rotate-45 bg-[#ABEF5F] rounded-2xl p-1"></i></button>
+                 </div>
+                </div>
+                
+                </div>
+                
+          </section>
+
+
+    </main>
+    <!-- Footer Section  -->
+    <footer class="manrope bg-[#1C1C1C]">
+      <div class=" mx-auto w-11/12 m-6 p-9">
+       <div class="text-center gap-4">
+        <button class="btn btn-ghost font-bold text-2xl text-[#E9E9E9]"><i
+          class="fa-solid fa-arrow-right -rotate-45 bg-[#ABEF5F] rounded-2xl p-1"></i> Rinterio</button>
+          <p class="text-[#737373]">The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal accents.</p>
+       </div>
+       <div class="mx-auto flex flex-col lg:flex lg:flex-row lg:justify-evenly">
+        <button class="btn btn-ghost text-[16px] font-medium text-[#E9E9E9]">Home</button>
+        <button class="btn btn-ghost text-[16px] font-medium text-[#E9E9E9]">Service</button>
+        <button class="btn btn-ghost text-[16px] font-medium text-[#E9E9E9]">Portfolio</button>
+        <button class="btn btn-ghost text-[16px] font-medium text-[#E9E9E9]">Blogs</button>
+        <button class="btn btn-ghost text-[16px] font-medium text-[#E9E9E9]">Contact</button>
+        
+       </div>
+       <div class="text-center mb-5">
+        <button class="btn btn-ghost font-bold text-2xl bg-[#ABEF5F]">Book Consult <i
+          class="fa-solid fa-arrow-right -rotate-45 bg-black rounded-2xl p-1 text-white"></i>
+       </div>
+      </div>
+<hr>
+    </footer>
+    
+</body>
+</html>
