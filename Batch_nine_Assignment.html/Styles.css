@@ -1,0 +1,173 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body{
+    font-family: "Merriweather", serif;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+/* banner section style statr here  */
+.banner-container{
+    max-width: 1200px;  
+    
+    min-height: 600px;
+    margin: 10px auto; 
+    background-image: url("../new-year-offer-resources/images/Banner\ Image.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+     background-color: rgba(0,0,0,0.4);
+     background-blend-mode: overlay;
+
+}
+.banner-content{
+    color:white;
+     display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center; 
+    height: 600px;
+    
+}
+h4{
+    font-size: 47px;
+font-weight: 400;
+
+}
+.h1{
+    font-size: 72px;
+font-weight: 900;
+
+}
+/* second section style here  */
+.section-container{
+   max-width: 900px;
+max-height: 1500px;
+margin: 0 auto;
+margin-top: 94px;
+
+}
+.off{
+    color:rgb(255, 0, 0);
+    font-size: 88px;
+font-weight: 700px;
+text-align: center;
+}
+.all{
+    font-size: 48px;
+font-weight: 700px;
+text-align: center;
+color: rgb(7, 2, 17);
+}
+.p{
+    text-align: center;
+    font-size: 24px;
+font-weight: 500;
+color: rgb(255, 0, 0);
+}
+.section-container{width: 800.9px;
+height: 900px;}
+
+/* midnight party section start here  */
+.midnight-party-container{
+    width: 1220px;
+    height: 550px;
+    
+    
+margin: 0 auto;
+margin-top: 94px;
+background-color: rgba(0,0,0,0.4);
+display: flex;
+/* gap: 10px;  */
+background-image: url("../new-year-offer-resources/images/Vectorrr.png");
+background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 35px;
+    background-blend-mode: overlay;
+
+
+}
+#midnight-button{
+  color:  rgb(255, 255, 255);
+font-family: Inter;
+font-size: 20px;
+font-weight: 700;
+
+}
+
+.leftside-content{
+    width: 50%;
+    height: 550px;
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.leftside-content h1{
+    font-size: 64px;
+font-weight: 900;
+color: rgb(255, 255, 255);
+
+}
+.leftside-content p{
+    color: rgba(255, 255, 255, 0.8);
+font-family: Inter;
+font-size: 18px;
+font-weight: 400;
+}
+.rightside-content{
+width: 50%;
+height: 550px;
+
+
+}
+.rightside-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* midnight party section end here  */
+/* holiday section start here  */
+.holiday-section-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 1068px;
+height: 260px;
+margin: 0 auto;
+position: relative;
+
+}
+h5{color: rgb(7, 2, 17);
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 500;
+
+}
+h1{font-family: Merriweather;
+    font-size: 72px;
+    font-weight: 900;
+
+}
+p{
+    color: rgba(7, 2, 17, 0.6);
+font-family: Inter;
+font-size: 20px;
+font-weight: 500;
+
+}
+.solid-color{
+    width: 1320px;
+height: 229px;
+background-color:red;
+position: absolute;
+top: 77%;
+
+}
